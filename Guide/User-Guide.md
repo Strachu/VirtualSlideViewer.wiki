@@ -8,7 +8,7 @@ Alternatively, the application can be started from a command line by entering th
 
 After the application has been started you should see the following window:
 <p align="center">
-<img src="Welcome Window.png"/>
+<img src="Guide/Welcome Window.png"/>
 </p>
 
 ## Virtual slide loading
@@ -17,18 +17,18 @@ As is written on the welcome screen to load a virtual slide click on the „File
 
 After you confirm your choice you should see a window telling you about the slide loading:
 <p align="center">
-<img src="Loading Screen.png"/>
+<img src="Guide/Loading Screen.png"/>
 </p>
 If you want to cancel the loading just click the “Cancel” button.
 
 After a few seconds the window should disappear and the main window should switch to a view similar to:
 <p align="center">
-<img src="After Loading.png"/>
+<img src="Guide/After Loading.png"/>
 </p>
 
 After the slide has been loaded you should choose the image you want to view. To do it you need to select a series in a series panel located at the bottom right corner of the application's window:
 <p align="center">
-<img src="Series chooser.png"/>
+<img src="Guide/Series chooser.png"/>
 </p>
 There you can see the thumbnails of the series. To display an image just double click on its thumbnail or select it with a single click and press the “Enter” key. An alternative is to click the right mouse button while pointing at the thumbnail and select the “Show” entry from a menu which has just popped up.
 
@@ -38,12 +38,12 @@ From the context menu of series panel you can also rename or remove the series. 
 
 After doing some of the above actions, a status bar will appear in the bottom of the window telling you what action has been done.
 <p align="center">
-<img src="Status Bar.png"/>
+<img src="Guide/Status Bar.png"/>
 </p>
 
 If you want, you can undo the action by pressing the “CTRL+Z” key combination or by clicking the “Undo” entry in the “Edit” menu:
 <p align="center">
-<img src="Undo menu.png"/>
+<img src="Guide/Undo menu.png"/>
 </p>
 As you can see in the above screen you can execute the action again by pressing the “CTRL+Y” key combination or by clicking the “Redo” entry.
 
@@ -53,7 +53,7 @@ After you choose the series in series panel, the main navigation panel will disp
 
 By default after every wheel rotation the image is increased by 10% of its current size. The zoom sensitivity can be changed in the preferences window:
 <p align="center">
-<img src="Preferences dialog.png"/>
+<img src="Guide/Preferences dialog.png"/>
 </p>
 To open this window select a “Preferences” entry from the “Edit” menu.
 
@@ -63,7 +63,7 @@ In the preferences window you can also see a mysterious option called “Resolut
 
 Besides of using the mouse wheel you can also change the zoom level with the usage of a slider located just above the series panel:
 <p align="center">
-<img src="Zoom bar.png"/>
+<img src="Guide/Zoom bar.png"/>
 </p>
 The zoom level can be changed either by dragging the handle of the slider or by entering desired zoom percentage into the text field.
 
@@ -73,7 +73,7 @@ To navigate to a different part of the image you should press the left mouse but
 
 Above the zoom slider there is a preview panel:
 <p align="center">
-<img src="Preview Panel.png"/>
+<img src="Guide/Preview Panel.png"/>
 </p>
 This panel shows the location of visible part of the image with a green rectangle.
 
@@ -83,7 +83,7 @@ Besides showing the current location, the panel also allows you to quickly navig
 
 If the chosen series contains more than one channel, Z plane or time point, the application will show sliders at the top of the main panel which allows you to change the currently visible plane of the image.
 <p align="center">
-<img src="Channel Chooser.png"/>
+<img src="Guide/Channel Chooser.png"/>
 </p>
 To change the desired plane of the image you should drag the handle of the slider until the desired image is displayed. Alternatively, to quickly change the plane, for example to the same image acquired under different conditions you can use the shortcut keys:
 - Q and E, respectively, decrements and increments the index of displayed channel,
@@ -94,7 +94,7 @@ To change the desired plane of the image you should drag the handle of the slide
 
 Every panel of the main window can be resized. To do it point the mouse cursor at the column separating the panels and drag it while holding the left mouse button. The panels can also be maximized thus hiding the other panels by clicking one of the arrows located at the top of the column:
 <p align="center">
-<img src="Maximize Arrows.png"/>
+<img src="Guide/Maximize Arrows.png"/>
 </p>
 
 ## Saving
@@ -103,7 +103,7 @@ After you have done some changes to the virtual slide, such as renamed or remove
 
 To save the image select the “Save” or “Save as...” entry from a “File” menu:
 <p align="center">
-<img src="File Menu.png"/>
+<img src="Guide/File Menu.png"/>
 </p>
 The “Save” option causes the changes to be saved in the original file if the saving to its format is supported by the application. Currently, the application supports saving only to a OME-TIFF format. If the format is unsupported, the function will behave the same as “Save as...” option. The “Save” option is inactive until the slide is modified.
 
@@ -111,7 +111,7 @@ The “Save as...” option allows you to save the virtual slide to a different 
 
 After the saving has been started, you will see a window showing you the progress of the save operation:
 <p align="center">
-<img src="Saving Progress Dialog.png"/>
+<img src="Guide/Saving Progress Dialog.png"/>
 </p>
 
 Due to huge sizes of virtual slides, the save operation is very long. Depending on the performance of your computer and the size of slide the operation can last from a few minutes to even a few hours.
