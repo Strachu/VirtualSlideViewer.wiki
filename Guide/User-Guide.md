@@ -26,7 +26,7 @@ After a few seconds the window should disappear and the main window should switc
 <img src="Guide/After Loading.png"/>
 </p>
 
-After the slide has been loaded you should choose the image you want to view. To do it you need to select a series in a series panel located at the bottom right corner of the application's window:
+After the slide has been loaded you should choose the image you want to view. To do it you need to choose a series in a series panel located at the bottom right corner of the application's window:
 <p align="center">
 <img src="Guide/Series chooser.png"/>
 </p>
@@ -49,7 +49,7 @@ As you can see in the above screen you can execute the action again by pressing 
 
 ## Zooming
 
-After you choose the series in series panel, the main navigation panel will display the entire image. To zoom the image select the point you want to zoom at and rotate the mouse wheel in the forward direction until you get the desired zoom level. To zoom out, do the same but rotate the wheel in the opposite direction.
+After you choose the series in series panel, the main navigation panel will display the entire image. To zoom the image point the mouse cursor at the point you want to zoom at and rotate the mouse wheel in the forward direction until you get the desired zoom level. To zoom out, do the same but rotate the wheel in the opposite direction.
 
 By default after every wheel rotation the image is increased by 10% of its current size. The zoom sensitivity can be changed in the preferences window:
 <p align="center">
