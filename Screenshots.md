@@ -1,5 +1,5 @@
 <p align="center">
-<img src="Screenshots/MainWindow.png"/><br/>
+<a href="Screenshots/MainWindow.png"><img src="Screenshots/MainWindow.png"/></a><br/>
 The main window of Virtual Slide Viewer after loading a virtual slide.
 </p>
 
